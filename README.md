@@ -8,7 +8,7 @@ Teaching drawings only. No patient data, not for diagnosis.
 
 ```html
 <div id="md"></div>
-<script src="https://cdn.jsdelivr.net/gh/Bashorc/med-drawings@1/med.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/Bashorc/med-drawings@main/med.js"></script>
 <script>ecg({S:['normal','af','flutter']})</script>
 ```
 
